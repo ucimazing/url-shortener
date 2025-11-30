@@ -1,0 +1,10 @@
+{
+  "name": "url-shortener-backend",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev src/index.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
